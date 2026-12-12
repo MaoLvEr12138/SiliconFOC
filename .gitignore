@@ -1,0 +1,31 @@
+# Zephyr West 工作区与编译产物
+zephyr_project/
+**/build/
+**/.sysbuild/
+
+# IDE 与本机绝对路径配置
+.vscode/
+.idea/
+*.code-workspace
+
+# 高云（Gowin）EDA 生成的编译与烧录产物
+impl/
+*.gprj.user
+*.log
+*.rpt
+*.bin
+*.fs
+
+# Python / 配置生成工具的虚拟环境与缓存
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# 操作系统与临时文件
+.DS_Store
+Thumbs.db
+*.tmp
+*.swp
+
