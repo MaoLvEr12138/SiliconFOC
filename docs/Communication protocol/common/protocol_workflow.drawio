@@ -1,0 +1,147 @@
+<mxfile host="65bd71144e">
+    <diagram id="7LxyoXiR0owSOWkoKMKE" name="第 1 页">
+        <mxGraphModel dx="1219" dy="955" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="j4AOZafSAJGlu-Ys0Anx-4" edge="1" parent="1" source="j4AOZafSAJGlu-Ys0Anx-1" style="edgeStyle=none;html=1;" target="j4AOZafSAJGlu-Ys0Anx-3">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="j4AOZafSAJGlu-Ys0Anx-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="上电开机" vertex="1">
+                    <mxGeometry height="60" width="120" x="354" y="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="j4AOZafSAJGlu-Ys0Anx-7" edge="1" parent="1" source="j4AOZafSAJGlu-Ys0Anx-3" style="edgeStyle=none;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="j4AOZafSAJGlu-Ys0Anx-6">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="j4AOZafSAJGlu-Ys0Anx-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="mcu发送&lt;b&gt;版本校验帧&lt;/b&gt;&lt;div&gt;双方交换校验字段&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="60" width="120" x="354" y="160" as="geometry"/>
+                </mxCell>
+                <mxCell id="j4AOZafSAJGlu-Ys0Anx-11" edge="1" parent="1" source="j4AOZafSAJGlu-Ys0Anx-6" style="edgeStyle=none;html=1;" target="j4AOZafSAJGlu-Ys0Anx-10">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="j4AOZafSAJGlu-Ys0Anx-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="mcu发送&lt;b&gt;初始化帧&lt;/b&gt;&lt;div&gt;fpga回复初始化结果&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="60" width="120" x="354" y="300" as="geometry"/>
+                </mxCell>
+                <mxCell id="j4AOZafSAJGlu-Ys0Anx-14" edge="1" parent="1" source="j4AOZafSAJGlu-Ys0Anx-8" style="edgeStyle=none;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="j4AOZafSAJGlu-Ys0Anx-13">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="j4AOZafSAJGlu-Ys0Anx-8" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="mcu发送&lt;b&gt;工作状态设置帧&lt;/b&gt;&lt;div&gt;fpga回复当前状态&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="60" width="150" x="339" y="610" as="geometry"/>
+                </mxCell>
+                <mxCell id="j4AOZafSAJGlu-Ys0Anx-12" edge="1" parent="1" source="j4AOZafSAJGlu-Ys0Anx-10" style="edgeStyle=none;html=1;" target="j4AOZafSAJGlu-Ys0Anx-8">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="j4AOZafSAJGlu-Ys0Anx-10" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="mcu发送期望的控制参数" vertex="1">
+                    <mxGeometry height="60" width="120" x="354" y="455" as="geometry"/>
+                </mxCell>
+                <mxCell id="j4AOZafSAJGlu-Ys0Anx-17" edge="1" parent="1" source="j4AOZafSAJGlu-Ys0Anx-13" style="edgeStyle=none;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="j4AOZafSAJGlu-Ys0Anx-15">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="j4AOZafSAJGlu-Ys0Anx-18" edge="1" parent="1" source="j4AOZafSAJGlu-Ys0Anx-13" style="edgeStyle=none;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="j4AOZafSAJGlu-Ys0Anx-16">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="j4AOZafSAJGlu-Ys0Anx-13" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="fpga下发当前电机状态" vertex="1">
+                    <mxGeometry height="60" width="120" x="354" y="750" as="geometry"/>
+                </mxCell>
+                <mxCell id="j4AOZafSAJGlu-Ys0Anx-20" edge="1" parent="1" source="j4AOZafSAJGlu-Ys0Anx-15" style="edgeStyle=none;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="j4AOZafSAJGlu-Ys0Anx-19">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="j4AOZafSAJGlu-Ys0Anx-22" connectable="0" parent="j4AOZafSAJGlu-Ys0Anx-20" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;" value="是" vertex="1">
+                    <mxGeometry relative="1" x="-0.243" y="-1" as="geometry">
+                        <mxPoint as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="j4AOZafSAJGlu-Ys0Anx-23" edge="1" parent="1" source="j4AOZafSAJGlu-Ys0Anx-15" style="edgeStyle=orthogonalEdgeStyle;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;" target="j4AOZafSAJGlu-Ys0Anx-13">
+                    <mxGeometry relative="1" x="0.3152" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="90" y="910"/>
+                            <mxPoint x="90" y="720"/>
+                            <mxPoint x="414" y="720"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="j4AOZafSAJGlu-Ys0Anx-24" connectable="0" parent="j4AOZafSAJGlu-Ys0Anx-23" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;" value="否" vertex="1">
+                    <mxGeometry relative="1" x="-0.8303" as="geometry">
+                        <mxPoint as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="j4AOZafSAJGlu-Ys0Anx-15" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;" value="mcu下发了参数修改？" vertex="1">
+                    <mxGeometry height="80" width="204" x="100" y="870" as="geometry"/>
+                </mxCell>
+                <mxCell id="j4AOZafSAJGlu-Ys0Anx-26" edge="1" parent="1" source="j4AOZafSAJGlu-Ys0Anx-16" style="edgeStyle=none;html=1;" target="j4AOZafSAJGlu-Ys0Anx-25">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="j4AOZafSAJGlu-Ys0Anx-27" connectable="0" parent="j4AOZafSAJGlu-Ys0Anx-26" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;" value="是" vertex="1">
+                    <mxGeometry relative="1" x="-0.1444" y="2" as="geometry">
+                        <mxPoint as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="j4AOZafSAJGlu-Ys0Anx-28" edge="1" parent="1" source="j4AOZafSAJGlu-Ys0Anx-16" style="edgeStyle=orthogonalEdgeStyle;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="j4AOZafSAJGlu-Ys0Anx-13">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="774" y="910"/>
+                            <mxPoint x="774" y="720"/>
+                            <mxPoint x="414" y="720"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="j4AOZafSAJGlu-Ys0Anx-29" connectable="0" parent="j4AOZafSAJGlu-Ys0Anx-28" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;" value="否" vertex="1">
+                    <mxGeometry relative="1" x="-0.861" y="-1" as="geometry">
+                        <mxPoint as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="j4AOZafSAJGlu-Ys0Anx-16" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;" value="mcu下发了&lt;div&gt;&lt;b&gt;工作状态设置帧(off)？&lt;/b&gt;&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="80" width="234" x="530" y="870" as="geometry"/>
+                </mxCell>
+                <mxCell id="j4AOZafSAJGlu-Ys0Anx-21" edge="1" parent="1" source="j4AOZafSAJGlu-Ys0Anx-19" style="edgeStyle=orthogonalEdgeStyle;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="j4AOZafSAJGlu-Ys0Anx-13">
+                    <mxGeometry relative="1" x="-0.0473" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="30" y="1040"/>
+                            <mxPoint x="30" y="720"/>
+                            <mxPoint x="414" y="720"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="j4AOZafSAJGlu-Ys0Anx-19" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="fpga调整控制参数" vertex="1">
+                    <mxGeometry height="60" width="120" x="142" y="1010" as="geometry"/>
+                </mxCell>
+                <mxCell id="j4AOZafSAJGlu-Ys0Anx-31" edge="1" parent="1" source="j4AOZafSAJGlu-Ys0Anx-25" style="edgeStyle=none;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="j4AOZafSAJGlu-Ys0Anx-30">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="j4AOZafSAJGlu-Ys0Anx-25" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="停止电机控制" vertex="1">
+                    <mxGeometry height="60" width="120" x="587" y="1010" as="geometry"/>
+                </mxCell>
+                <mxCell id="j4AOZafSAJGlu-Ys0Anx-34" edge="1" parent="1" source="j4AOZafSAJGlu-Ys0Anx-30" style="edgeStyle=orthogonalEdgeStyle;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="j4AOZafSAJGlu-Ys0Anx-13">
+                    <mxGeometry relative="1" x="-0.038" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="860" y="1170"/>
+                            <mxPoint x="860" y="720"/>
+                            <mxPoint x="414" y="720"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="j4AOZafSAJGlu-Ys0Anx-35" connectable="0" parent="j4AOZafSAJGlu-Ys0Anx-34" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;" value="是" vertex="1">
+                    <mxGeometry relative="1" x="-0.9572" y="1" as="geometry">
+                        <mxPoint as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="j4AOZafSAJGlu-Ys0Anx-30" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;" value="mcu下发了&lt;div&gt;&lt;b&gt;工作状态设置帧(on)&lt;/b&gt;？&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="80" width="224" x="535" y="1130" as="geometry"/>
+                </mxCell>
+                <mxCell id="j4AOZafSAJGlu-Ys0Anx-32" edge="1" parent="1" source="j4AOZafSAJGlu-Ys0Anx-30" style="edgeStyle=orthogonalEdgeStyle;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;innerLoopWaypoints=1;" target="j4AOZafSAJGlu-Ys0Anx-30">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="535" y="1090"/>
+                            <mxPoint x="647" y="1090"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="j4AOZafSAJGlu-Ys0Anx-33" connectable="0" parent="j4AOZafSAJGlu-Ys0Anx-32" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;" value="否" vertex="1">
+                    <mxGeometry relative="1" x="-0.8339" as="geometry">
+                        <mxPoint as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>
