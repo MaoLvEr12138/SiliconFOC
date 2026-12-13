@@ -1,0 +1,77 @@
+# SiliconFOC 技术说明书 - MkDocs Material 配置文件
+site_name: SiliconFOC 技术说明书
+site_description: 面向 MCU 工程师的零 Verilog 多路 FPGA/CPLD FOC 卸载框架
+site_url: https://maolver12138.github.io/SiliconFOC/
+repo_url: https://github.com/MaoLvEr12138/SiliconFOC
+repo_name: MaoLvEr12138/SiliconFOC
+
+theme:
+  name: material
+  language: zh
+  palette:
+    # 浅色模式
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: indigo
+      accent: blue
+      toggle:
+        icon: material/brightness-7
+        name: 切换到深色模式
+    # 深色模式
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: indigo
+      accent: light blue
+      toggle:
+        icon: material/brightness-4
+        name: 切换到浅色模式
+  features:
+    - navigation.tabs          # 顶部主导航标签
+    - navigation.sections      # 左侧分组展开
+    - navigation.top           # 返回顶部按钮
+    - search.suggest           # 搜索建议
+    - search.highlight         # 搜索词高亮
+    - content.code.copy        # 代码块一键复制
+
+# 引入自定义样式（寄存器 RW/RO/W1C 彩色徽章、合并单元格表格美化）
+extra_css:
+  - stylesheets/extra.css
+
+# 启用常用 Markdown 扩展（提示框、表格、代码高亮、数学公式、Mermaid 图表、文字高亮）
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.mark
+  - pymdownx.caret
+  - pymdownx.tilde
+  - tables
+  - attr_list
+  - md_in_html
+  - toc:
+      permalink: true
+  - pymdownx.arithmatex:
+      generic: true
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+
+# 引入 MathJax 渲染数学公式
+extra_javascript:
+  - https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js
+
+# 说明书章节导航目录（零散文档在此汇总为完整说明书）
+nav:
+  - 项目总览: index.md
+  - 通信协议规范:
+      - 00. SPI 传输层与地址空间: protocol/00_spi_transport.md
+      - 01. 六步换相协议（6-Step）: protocol/01_six_step.md
+      # 后续章节完成时取消注释即可自动并入说明书：
+      # - 02. 有感 FOC 协议（Sensored FOC）: protocol/02_foc_sensored.md
+      # - 03. 无感 FOC 协议（Sensorless FOC）: protocol/03_foc_sensorless.md

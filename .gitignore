@@ -16,6 +16,13 @@ impl/
 *.bin
 *.fs
 
+# Icarus Verilog 仿真临时产物
+*.vcd
+*.out
+
+# MkDocs 静态文档构建输出
+site/
+
 # Python / 配置生成工具的虚拟环境与缓存
 .venv/
 venv/

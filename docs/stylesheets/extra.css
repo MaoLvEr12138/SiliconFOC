@@ -1,0 +1,97 @@
+/* SiliconFOC 文档自定义样式：硬件寄存器权限徽章与合并单元格表格优化 */
+
+/* 寄存器权限彩色徽章 */
+.badge {
+  display: inline-block;
+  padding: 0.1rem 0.45rem;
+  border-radius: 0.25rem;
+  font-size: 0.72rem;
+  font-weight: 700;
+  font-family: var(--md-code-font-family);
+  line-height: 1.3;
+  vertical-align: middle;
+}
+
+.badge-rw {
+  background-color: rgba(46, 125, 50, 0.16);
+  color: #2e7d32;
+  border: 1px solid rgba(46, 125, 50, 0.35);
+}
+
+.badge-ro {
+  background-color: rgba(21, 101, 192, 0.16);
+  color: #1565c0;
+  border: 1px solid rgba(21, 101, 192, 0.35);
+}
+
+.badge-wo {
+  background-color: rgba(156, 39, 176, 0.16);
+  color: #8e24aa;
+  border: 1px solid rgba(156, 39, 176, 0.35);
+}
+
+.badge-w1c {
+  background-color: rgba(239, 108, 0, 0.16);
+  color: #ef6c00;
+  border: 1px solid rgba(239, 108, 0, 0.35);
+}
+
+.badge-rsvd {
+  background-color: rgba(117, 117, 117, 0.14);
+  color: #757575;
+  border: 1px solid rgba(117, 117, 117, 0.3);
+}
+
+/* 深色模式下提亮文字对比度 */
+[data-md-color-scheme="slate"] .badge-rw   { color: #81c784; }
+[data-md-color-scheme="slate"] .badge-ro   { color: #64b5f6; }
+[data-md-color-scheme="slate"] .badge-wo   { color: #ce93d8; }
+[data-md-color-scheme="slate"] .badge-w1c  { color: #ffb74d; }
+[data-md-color-scheme="slate"] .badge-rsvd { color: #bdbdbd; }
+
+/* 合并单元格（HTML 帧结构/位域表）样式增强 */
+.reg-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.78rem;
+  margin: 1rem 0;
+  text-align: center;
+}
+
+.reg-table th,
+.reg-table td {
+  border: 1px solid var(--md-typeset-table-color, rgba(128, 128, 128, 0.35));
+  padding: 0.45rem 0.5rem;
+}
+
+.reg-table th {
+  background-color: var(--md-code-bg-color);
+  font-weight: 700;
+}
+
+.reg-table .bit-hdr {
+  font-family: var(--md-code-font-family);
+  font-size: 0.72rem;
+  opacity: 0.85;
+}
+
+.reg-table .cell-rsvd {
+  background-color: rgba(128, 128, 128, 0.1);
+  color: #888;
+}
+
+.reg-table .cell-hl {
+  background-color: rgba(21, 101, 192, 0.1);
+  font-weight: 600;
+}
+
+/* 常用语义文字染色快捷类 */
+.text-danger  { color: #e53935; font-weight: 600; }
+.text-warn    { color: #f57c00; font-weight: 600; }
+.text-ok      { color: #2e7d32; font-weight: 600; }
+.text-info    { color: #1976d2; font-weight: 600; }
+
+[data-md-color-scheme="slate"] .text-danger { color: #ef5350; }
+[data-md-color-scheme="slate"] .text-warn   { color: #ffa726; }
+[data-md-color-scheme="slate"] .text-ok     { color: #66bb6a; }
+[data-md-color-scheme="slate"] .text-info   { color: #64b5f6; }
