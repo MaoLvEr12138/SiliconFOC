@@ -57,12 +57,10 @@
 
 ## 二、子指令空间划分与通用指令表
 
-为了保证三大控制协议与通用指令长期演进互不冲突，`cmd (u8)` 按功能号段严格划分：
-
 <table class="reg-table" style="text-align:left;">
   <tr>
-    <th style="width:11%; text-align:center;">大类</th>
-    <th style="width:11%; text-align:center;">cmd</th>
+    <th style="width:11%; text-align:center;">指令类型</th>
+    <th style="width:11%; text-align:center;">指令编号</th>
     <th style="width:12%;">指令名称</th>
     <th style="width:26%;">请求 <code>payload</code> (MCU→FPGA)</th>
     <th style="width:26%;">响应 <code>payload</code> (FPGA→MCU)</th>
