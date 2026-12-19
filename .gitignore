@@ -3,6 +3,9 @@ zephyr_project/
 **/build/
 **/.sysbuild/
 
+# 高云工程目录
+fpga_project/
+
 # IDE 与本机绝对路径配置
 .vscode/
 .idea/
